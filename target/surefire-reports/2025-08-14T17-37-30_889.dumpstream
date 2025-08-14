@@ -1,0 +1,5 @@
+# Created at 2025-08-14T17:37:31.778
+Boot Manifest-JAR contains absolute paths in classpath 'D:\OneDrive\Desktop\WorkHive_-main\WorkHive_-main\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

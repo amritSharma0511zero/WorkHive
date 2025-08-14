@@ -1,0 +1,3 @@
+com\amdocs\whs\test\InputValidatorTest.class
+com\amdocs\whs\test\MockUserDao.class
+com\amdocs\whs\test\UserServiceTest.class
